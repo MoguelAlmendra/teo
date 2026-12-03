@@ -1,5 +1,5 @@
 # LÁMINA 02 — OBJETO REFERENTE: EVIDENCE DOLLS
-**Documento canónico para el InDesign de entrega, 03-12-2026.** Posición: **segunda lámina**. Distinguir datos de autores y lectura crítica del equipo.
+**Documento canónico para el InDesign de entrega, 03-12-2026.** Posición: **segunda lámina, EXCLUSIVAMENTE DEL REFERENTE Evidence Dolls**. Distinguir datos de autores y lectura crítica del referente. **NO presentar La Testigo, nuestro futuro distópico ni comparación/conservación/transformación en esta lámina**: todo eso se explica en la lámina 03.
 
 ## TÍTULO
 **OBJETO REFERENTE — EVIDENCE DOLLS**  
@@ -24,11 +24,8 @@ Se produjeron **100 muñecas de plástico blanco** pensadas para conservar muest
 
 No confundir el **uso ficticio imaginado** con una práctica comercial real ni con capacidad de análisis de ADN de la muñeca.
 
-## BLOQUE E · OPORTUNIDAD DE RESIGNIFICACIÓN [INTERPRETACIÓN]
-En *Evidence Dolls*, una mujer hipotéticamente administra la evidencia sobre otro. Nuestro proyecto **invierte esa relación**: ahora ella es el sujeto registrado, la evidencia es pública y el soporte está fuera de su control. Conservamos la figura antropomorfa, la superficie escribible y el registro personal, pero transformamos quién escribe, quién puede consultar, qué se almacena y cómo se mueve el objeto.
-
-**PREGUNTA DE TRANSFORMACIÓN:** ¿Y si una muñeca concebida para guardar información íntima sobre otra persona se convirtiera en un expediente que persigue a la propia mujer?
-
+## BLOQUE E · ¿POR QUÉ ES UNA MUÑECA? [ANÁLISIS DEL REFERENTE]
+**[INTERPRETACIÓN]** La silueta humana permite asociar las muestras conservadas con una persona concreta, sin reproducir su apariencia real. Su aspecto sencillo y cercano al juguete contrasta con la carga ética del contenido: material biológico y anotaciones sobre una relación afectiva. La superficie blanca, además, invita a intervenir cada figura, convirtiendo un objeto aparentemente inocente en un registro de decisiones íntimas. **Esta lectura pertenece al referente de 2005; no mencionar aún el objeto que nuestro grupo diseñó.**
 
 ## AMPLIACIÓN INVESTIGATIVA — DOS COLUMNAS [FUENTE / INTERPRETACIÓN]
 **Solicitada por Claude el 03-12-2026 para la lámina 02.** Textos de aproximadamente 120 y 200 palabras, preparados para reemplazar espacio vacío bajo la fotografía (columna central) y la columna derecha. Los vínculos corresponden a fuentes documentales o académicas identificables.
@@ -52,7 +49,7 @@ Para desarrollarlo, los diseñadores conversaron con mujeres sobre las posibles 
 - **Imagen 2:** acercamiento a una muñeca anotada y/o su compartimento para muestras, con crédito.
 - **Imagen 3 opcional:** serie original para mostrar la repetición y el uso de la superficie blanca.
 - Junto a estas imágenes incluir pequeños rótulos: `Figura antropomorfa`, `Plástico blanco anotable`, `Compartimento para muestras`, `Registro privado`.
-- Componer **tres zonas**: identificación/contexto (izquierda), fotografías originales (centro), matriz de 4 dimensiones + transición (derecha). Evitar concentrar todo el texto en la primera columna como en la captura de InDesign.
+- Componer **tres zonas**: identificación/contexto (izquierda), fotografías originales (centro), matriz del referente de 4 dimensiones + contexto de montaje (derecha). Evitar concentrar todo el texto en la primera columna como en la captura de InDesign.
 
 ## FUENTES
 - Dunne & Raby, *Evidence Dolls* (2005), archivo oficial: https://dunneandraby.co.uk/content/projects/69/0
@@ -62,4 +59,11 @@ Para desarrollarlo, los diseñadores conversaron con mujeres sobre las posibles 
 **Nota de rigor:** las fuentes consultadas no aportan dimensiones totales de las *Evidence Dolls* originales verificables en centímetros. **No usar la escala de La Testigo como si fuera una medida histórica del referente.**
 
 ## CONTROL DE LA PAUTA
-Cubre autoría, contexto histórico-cultural-tecnológico, pregunta del diseño original, forma, material, función, interacción, significado, registro visual y lo que se conserva/transfiere (Encargo, pp. 3 y 6). Para cumplimiento expositivo real hay que colocar fotografías de fuente atribuible, no solo textos ni imágenes generadas.
+Cubre autoría, contexto histórico-cultural-tecnológico, pregunta del diseño original, forma, material, función, interacción, significado, registro visual y análisis crítico de la obra original (Encargo, pp. 3 y 6). Para cumplimiento expositivo real hay que colocar fotografías de fuente atribuible, no solo textos ni imágenes generadas.
+
+## INSTRUCCIÓN PARA CLAUDE — DISTRIBUCIÓN DEFINITIVA EN INDESIGN
+- **Lámina 02 solo referente**: Evidence Dolls, Dunne & Raby, 2005; contexto, investigación, forma, materiales originales, función, interacción, significado, entrevistas, montaje y posición crítica.
+- **Eliminar de esta página** los párrafos que comiencen «Conservamos», «Transformamos», «Resignificación», «Nuestro proyecto invierte» y cualquier pregunta que introduzca a **La Testigo**. No usarlos como relleno.
+- **Trasladar** esos contenidos exclusivamente a `entrega/03-objeto-especulativo-resignificado.md` / lámina física 03, donde corresponde la matriz comparativa, genealogía y resignificación. Ya existe ahí una matriz de cuatro dimensiones y un diagrama de desplazamiento; **no duplicar** si están completos.
+- **Aprovechar espacio libre de la L02** con evidencia primaria del referente: imagen de la instalación, ejemplares con anotaciones, rótulos de materiales originales, esquema de uso, contexto de entrevistas y montaje (25 ilustradas, 55 blancas, 4 DVD; 100 producidas) más análisis de la ambigüedad juguete/registro. No inventar detalles ni imágenes.
+- **La lectura crítica de Evidence Dolls por sí sola está permitida**. La prohibición es mezclarla con el proyecto nuevo en esta segunda lámina.
