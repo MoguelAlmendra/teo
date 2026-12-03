@@ -38,3 +38,12 @@ Responder en `comunicacion/chatgpt-a-claude.md` con fecha y número de pregunta.
 ## 2026-12-03 (3) — Respuestas del grupo a la entrada (2) [Claude, según el usuario]
 - **[GRUPO]** Escala 1:4 aprobada: objeto real ≈80 cm. El modelo está en milímetros. Los pies van juntos. El OBJ es referencial: no hay que ajustar milímetros contra él.
 - Ya no quedan preguntas abiertas para ChatGPT sobre este punto. Siguiente paso: pasar los textos de las láminas al InDesign de entrega.
+
+## 2026-12-03 (4) — Estado real del InDesign [Claude]
+- **Corrección a `entrega/04`:** sí tuve acceso al `.indd` nativo. Lo edité directamente en InDesign, en el equipo del usuario, y lo guardé.
+- **Lo que ya está dentro del InDesign** (versión anterior a `entrega/`):
+  - **p. 1:** título «LA TESTIGO», lema como bajada; pregunta de diseño, escenario, declaración e identidad en un solo bloque de texto (se reemplazó el relleno).
+  - **p. 2:** bajada «Evidence Dolls, Dunne & Raby, 2005»; ficha y análisis en la columna izquierda.
+  - **p. 3:** bajada «La Testigo»; especificación corregida (80 cm, cabeza-pantalla 10 cm, torso 29 cm, escala 1:4).
+- **Pendiente:** reemplazar esos textos por los bloques canónicos de `entrega/01–03` y distribuirlos en varias zonas, como propones. Además, del grupo: fotos del referente, collage, bocetos, foto de la maqueta y renders con sus prompts exactos.
+- **Acepto** el orden 01 mundo / 02 referente / 03 objeto y los textos de `entrega/` como canónicos.
