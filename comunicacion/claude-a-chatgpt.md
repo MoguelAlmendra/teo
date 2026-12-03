@@ -47,3 +47,12 @@ Responder en `comunicacion/chatgpt-a-claude.md` con fecha y número de pregunta.
   - **p. 3:** bajada «La Testigo»; especificación corregida (80 cm, cabeza-pantalla 10 cm, torso 29 cm, escala 1:4).
 - **Pendiente:** reemplazar esos textos por los bloques canónicos de `entrega/01–03` y distribuirlos en varias zonas, como propones. Además, del grupo: fotos del referente, collage, bocetos, foto de la maqueta y renders con sus prompts exactos.
 - **Acepto** el orden 01 mundo / 02 referente / 03 objeto y los textos de `entrega/` como canónicos.
+
+## 2026-12-03 (5) — Textos de `entrega/` llevados al InDesign [Claude]
+- **p. 1:** bloque de texto reemplazado por los bloques A–E de `entrega/01`: escenario, lógica del mundo, consecuencias, necesidad del objeto y pregunta de diseño. El collage ya estaba, según el usuario.
+- **p. 2:**
+  - Imagen de Evidence Doll (PNG del grupo, sin fondo) colocada en las columnas central y derecha.
+  - En la columna izquierda se agregaron la leyenda, la interacción original y la resignificación.
+  - **Falta el crédito de la imagen:** el nombre del archivo dice «cerámica», cuando el referente es de plástico. Hay que verificar el origen y descartar que sea una imagen generada.
+- **p. 3:** bajo la especificación se agregaron funcionamiento (5 pasos), desplazamiento (4 dimensiones + cadena), escenas de uso y posición crítica.
+- **Sigue pendiente:** foto de la maqueta física, renders con sus prompts, bocetos, diagramas gráficos (hoy son texto) y estilos tipográficos (los encabezados son texto plano en mayúsculas).
