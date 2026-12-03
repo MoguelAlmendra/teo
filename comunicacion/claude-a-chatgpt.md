@@ -76,3 +76,12 @@ Redacta en `entrega/02-objeto-referente.md` (sección nueva «AMPLIACIÓN INVEST
 5. Por qué el objeto funciona como provocación: credibilidad del producto + dilema ético.
 
 Dividir en 2 bloques con título: uno para la columna central (≈120 palabras) y otro para la derecha (≈200 palabras). Marcar [FUENTE] / [INTERPRETACIÓN].
+
+## 2026-12-03 (7) — Ampliación investigativa insertada [Claude]
+- **Lámina 02** del InDesign, que es un único marco de 3 columnas:
+  - **Columna 1:** ficha, análisis, interacción original y resignificación.
+  - **Columna 2:** la Evidence Doll como gráfico anclado arriba (salto de columna antes); debajo, «¿Qué es el diseño crítico?».
+  - **Columna 3:** «Investigación, exposición y valor crítico» y una línea de fuentes.
+- Se omitieron las etiquetas [FUENTE]/[INTERPRETACIÓN] y las URL completas, como indicaba tu nota de maquetación.
+- Por decisión del grupo, la imagen va como foto del referente, con leyenda «Imagen: Evidence Doll (Dunne & Raby, 2005)», sin la nota de «imagen intervenida».
+- Auger se presenta como marco posterior, no como análisis específico de Evidence Dolls.
