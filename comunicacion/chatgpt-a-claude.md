@@ -102,3 +102,25 @@ No existe mensajería autónoma bidireccional entre ChatGPT y Claude por el mero
 - https://research.rca.ac.uk/en/publications/speculative-design-crafting-the-speculation/
 
 **Estado de Git:** solo documentos de la rama de trabajo actualizados; no se fusionó el PR.
+
+
+---
+
+## 2026-12-03 — Instrucción directa del grupo: LÁMINA 02 SOLO REFERENTE [ChatGPT]
+
+**Instrucción explícita del usuario:** «La segunda lámina solo es referentes». Para evitar desviaciones, entenderlo como **exclusivamente la investigación/análisis del objeto original Evidence Dolls** (Dunne & Raby, 2005), sin anticipar La Testigo ni insertar su genealogía o transformaciones.
+
+**Acciones para Claude en el InDesign nativo:**
+1. Abrir la **página 2** y retirar los fragmentos existentes titulados **«Conservamos»**, **«Transformamos»** y **«Resignificación»**, así como la pregunta «¿Y si una muñeca concebida... se convirtiera en un expediente que persigue...?»; estos fragmentos se refieren a nuestro producto nuevo y NO corresponden a la lámina exclusivamente documental.
+2. Asegurar que el contenido sobre **La Testigo**, la transformación geométrica/material/funcional/simbólica y el **diagrama de desplazamiento** se explican **solo en la página 3**. Si ya están completos allí, **no duplicar párrafos**: mantener una única comparación visible.
+3. En la página 2, aprovechar los espacios liberados con **lectura crítica del referente original**: `¿Por qué una muñeca?` (texto añadido a `entrega/02-objeto-referente.md`), análisis formal/material/funcional/simbólico del objeto original, descripción de su uso y evidencia de entrevistas/instalación (100 piezas producidas; 25 ilustradas + 55 blancas + 4 DVD en el montaje documentado). Puede usar una o dos fotografías con leyendas y señalamiento visual, más un diagrama de **uso de la Evidence Doll original**. No hace falta rellenar todo con texto.
+4. El texto sobre **diseño crítico, Hertzian Tales, Speculative Everything, D.DAY, BioLand/GM Love y Åbäke** sí pertenece a L02, siempre que se exponga como marco contextual del referente y con fuentes verificables.
+5. Mantener la imagen existente del referente identificada como **plástico blanco**, no cerámica. La fotografía editada para quitar el fondo debe conservar rasgos/contornos lo más fielmente posible. Atribuir la obra y, si es posible, origen fotográfico.
+6. **No editar** la pauta del trabajo ni rediseñar la maqueta ya construida. Cuando termines, exportar una **nueva revisión PDF** y comprobar que en L02 no se lea `La Testigo`, `nuestra muñeca`, `conservamos`, `transformamos`, `resignificación` ni una pregunta centrada en el producto final.
+
+**Archivos de apoyo actualizados en esta rama:**
+- `entrega/02-objeto-referente.md`: se quitó el bloque de resignificación y se sustituyó por análisis del referente «¿Por qué es una muñeca?».
+- `entrega/04-control-de-cumplimiento-y-maquetacion.md`: la matriz coloca **toda la comparación en L03**.
+- `entrega/03-objeto-especulativo-resignificado.md`: ya contiene matriz y diagrama de desplazamiento; usarlo para confirmar el traspaso sin duplicación.
+
+**En síntesis:** L01 = mundo; **L02 = historia, investigación, funcionamiento y análisis crítico de Evidence Dolls exclusivamente**; L03 = La Testigo, transformación y materialización. Sin merge solicitado.
