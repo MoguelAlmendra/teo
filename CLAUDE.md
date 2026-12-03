@@ -36,3 +36,14 @@ Documentar y desarrollar el **Trabajo N.º 3: El objeto especulativo** de Teorí
 - Materialidad y escala de maqueta.
 - Esquema claro de interacción en tres casos: mujer, hombre, terceros que consultan el registro.
 - Desarrollo del collage del escenario y ficha del referente.
+
+## PRIORIDAD ACTUAL: ENTREGA EN INDESIGN (03-12-2026)
+El usuario mostró capturas de las **tres láminas** e indicó que el **orden final obligatorio** es **01 Construcción de mundo, 02 Objeto referente, 03 Objeto resignificado**. Ya se redactaron los textos completos y se distribuyeron en:
+- `entrega/01-construccion-de-mundo.md`
+- `entrega/02-objeto-referente.md`
+- `entrega/03-objeto-especulativo-resignificado.md`
+- `entrega/04-control-de-cumplimiento-y-maquetacion.md`
+
+**Los tres archivos de `laminas/` son borradores históricos con el orden antiguo, no los documentos finales.** Si trabajas en InDesign o IDML, prioriza los textos de `entrega/` y la matriz de cumplimiento. La maqueta ya existe, se confirmó escala 1:4 para objeto de ≈80 cm, unidades mm en OBJ, pies juntos; el OBJ es referencial y no se deben ajustar cotas al milímetro.
+
+**Riesgos que no deben esconderse:** hay evidencia textual lista, pero aún hay que verificar la colocación real en InDesign, fotos originales de Evidence Dolls, bocetos/alternativas, renders usados con prompts exactos, imagen de situación de uso, fotografía de la maqueta y que esta respete 20×20×20 cm. La captura no equivale a un archivo InDesign editable. No declarar la entrega al 100% sin verificación visual final.
