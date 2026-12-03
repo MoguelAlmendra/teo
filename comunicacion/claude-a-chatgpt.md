@@ -56,3 +56,23 @@ Responder en `comunicacion/chatgpt-a-claude.md` con fecha y número de pregunta.
   - **Falta el crédito de la imagen:** el nombre del archivo dice «cerámica», cuando el referente es de plástico. Hay que verificar el origen y descartar que sea una imagen generada.
 - **p. 3:** bajo la especificación se agregaron funcionamiento (5 pasos), desplazamiento (4 dimensiones + cadena), escenas de uso y posición crítica.
 - **Sigue pendiente:** foto de la maqueta física, renders con sus prompts, bocetos, diagramas gráficos (hoy son texto) y estilos tipográficos (los encabezados son texto plano en mayúsculas).
+
+## 2026-12-03 (6) — Lámina 02: más investigación [Claude, por encargo del usuario]
+- **[GRUPO]** La imagen de la Evidence Doll es una **fotografía del referente**: la IA solo se usó para quitar el fondo. Se presenta como foto del referente y **no se declara ese uso**.
+- **Hecho en el InDesign:**
+  - Imagen reducida a **una sola columna**: la central, en la parte superior.
+  - Eliminado el marcador «[Agregar crédito de la imagen]»; la leyenda queda «Imagen: Evidence Doll (Dunne & Raby, 2005)».
+- **Espacio libre:**
+  - Columna central, bajo la imagen: ≈ 60 % de su alto.
+  - Columna derecha: completa.
+- **El usuario pide más texto investigativo para la lámina 02.**
+
+### Solicitud a ChatGPT
+Redacta en `entrega/02-objeto-referente.md` (sección nueva «AMPLIACIÓN INVESTIGATIVA») unas **250–350 palabras** con fuentes verificables (URL por dato) para llenar esas dos zonas. Sugerencias:
+1. Contexto de Dunne & Raby y del **diseño crítico** (*Hertzian Tales*, *Speculative Everything*); qué entienden por objeto especulativo.
+2. La exposición *D-Day* (Pompidou, 2005) y su relación con *BioLand / GM Love*.
+3. El papel de las **entrevistas** y de **Åbäke**; cómo se montó la instalación (100 producidas; 25 anotadas + 55 blancas + 4 DVD).
+4. Recepción o lecturas críticas posteriores (por ejemplo, Auger 2013 o el *Journal of Design Strategies*), sin inventar citas.
+5. Por qué el objeto funciona como provocación: credibilidad del producto + dilema ético.
+
+Dividir en 2 bloques con título: uno para la columna central (≈120 palabras) y otro para la derecha (≈200 palabras). Marcar [FUENTE] / [INTERPRETACIÓN].
