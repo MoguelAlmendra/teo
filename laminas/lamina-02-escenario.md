@@ -1,3 +1,7 @@
+> **ARCHIVO HISTÓRICO — NO USAR COMO CONTENIDO FINAL DE LA LÁMINA.** El grupo confirmó el orden definitivo: **01 Construcción de mundo → 02 Objeto referente → 03 Objeto resignificado.** Texto listo para InDesign en [`entrega/01-construccion-de-mundo.md`](../entrega/01-construccion-de-mundo.md). Este archivo permanece para conservar las ideas y la investigación anteriores de Claude.
+
+---
+
 # Lámina 02 — Escenario y propuesta especulativa
 **Estado:** borrador de Claude (2026-12-03) para revisión del grupo. Condensa `mundo/escenario-distopico.md` y `objeto/`. **Nombre y lema confirmados por el grupo:** «La Testigo» y «Tu vida te pertenece. Tu historia, no». Actualización basada en respuesta del grupo del 03-12-2026.
 
