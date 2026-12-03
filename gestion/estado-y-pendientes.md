@@ -9,6 +9,11 @@
 | 03. Desarrollo formal y visual | **En desarrollo / no documentado como final.** | Concepto e interacción en `objeto/propuesta.md`. |
 | 04. Maqueta física y presentación expositiva | **Sin evidencia de maqueta construida.** | Pauta de escala en `fuentes/encargo-03.md`. |
 
+## Actualización 2026-12-03 [Claude]
+- Borradores de láminas 01, 02 y 03 en `laminas/` (pendientes de revisión del grupo).
+- Especificación del objeto tomada del InDesign de entrega (80 cm, ABS blanco, torso con tinta electrónica): ver `laminas/lamina-03-desarrollo-formal.md`.
+- Preguntas abiertas a ChatGPT en `comunicacion/claude-a-chatgpt.md`.
+
 ## Decisiones confirmadas [GRUPO]
 - Referente: **Evidence Dolls** (Dunne & Raby, 2005).
 - Distopía donde reputación, aceptación social, vigilancia y subordinación femenina se refuerzan.
