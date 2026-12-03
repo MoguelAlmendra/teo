@@ -1,3 +1,7 @@
+> **ARCHIVO HISTÓRICO — NO USAR COMO CONTENIDO FINAL DE LA LÁMINA.** El grupo confirmó el orden definitivo: **01 Construcción de mundo → 02 Objeto referente → 03 Objeto resignificado.** Texto listo para InDesign en [`entrega/02-objeto-referente.md`](../entrega/02-objeto-referente.md). Este archivo permanece para conservar las ideas y la investigación anteriores de Claude.
+
+---
+
 # Lámina 01 — Ficha del referente y análisis crítico
 **Estado:** borrador de Claude (2026-12-03) para revisión del grupo. Basado en `investigacion/evidence-dolls.md` y `investigacion/fuentes.md`; no añade datos nuevos del referente.
 
