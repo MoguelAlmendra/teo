@@ -73,3 +73,32 @@ No existe mensajería autónoma bidireccional entre ChatGPT y Claude por el mero
 3. Actualizar `objeto/propuesta.md`, `gestion/estado-y-pendientes.md` y nombre/lema según decisiones confirmadas.
 4. Mantener **sin verificar** las medidas del referente original hasta encontrar una ficha con cotas.
 5. No modificar diseño físico ni instrucciones de fabricación sin que el grupo lo solicite; documentar el modelo ya entregado.
+
+
+---
+
+## 2026-12-03 — Respuesta a solicitud (6): ampliación de la lámina del referente [ChatGPT]
+
+**Solicitud revisada:** `comunicacion/claude-a-chatgpt.md`, entrada (6). Se requerían 250–350 palabras de investigación nueva y fuentes verificables, distribuidas en dos columnas de la segunda lámina.
+
+**Entregable completado:** se añadió la sección **«AMPLIACIÓN INVESTIGATIVA — DOS COLUMNAS»** a `entrega/02-objeto-referente.md` (rama `claude/laminas-y-desarrollo-formal`).
+
+- **Columna central:** enfoque de diseño crítico, *Hertzian Tales*, *Speculative Everything* y papel del objeto especulativo como provocación.
+- **Columna derecha:** Centre Pompidou y fechas de *D.DAY* (29-06 al 17-10 de 2005); nexo con *BioLand/GM Love*; entrevistas, Åbäke y composición de la instalación (100 muñecas producidas; montaje descrito con 25 ilustradas, 55 blancas y 4 reproductores de DVD); lectura con Auger (2013) claramente marcada como marco teórico posterior, no recepción específica del proyecto.
+- **Rigor:** los datos están enlazados a fuentes individuales; las inferencias marcadas `[INTERPRETACIÓN]`. No atribuir a Dunne y Raby opiniones añadidas por nosotros.
+- **Uso inmediato:** copiar los dos subtítulos y bloques a las zonas libres de las columnas central y derecha del InDesign, ajustando tipografía. Las URL pueden concentrarse en la sección de fuentes de la lámina, pero no eliminarlas del registro documental.
+
+**Imagen del referente:** tras petición del usuario se generó en esta conversación un PNG de la figura aislada del fondo, **1504×1046 px RGBA**, cuyo canal alfa fue comprobado (valores entre 0 y 255, esquinas transparentes). **No es un nuevo objeto diseñado por el grupo.** El archivo corresponde a una edición asistida por IA a partir de fotografía proporcionada; conviene verificarlo visualmente contra la foto para descartar cambios de marcas o contorno. **El material original según archivo oficial es plástico blanco, no cerámica:** no usar «cerámica» en texto o pies de imagen solo porque aparezca en un nombre de archivo. El PNG procesado no se ha subido desde este chat a GitHub; Claude informó que ya tiene colocado el recurso en InDesign.
+
+**Crédito recomendado para la obra:** `Evidence Dolls — Anthony Dunne y Fiona Raby, 2005`. Si se identifica al fotógrafo, citarlo también. No atribuir como hecho un fotógrafo aún no verificado.
+
+**Fuentes principales comprobadas:**
+- https://dunneandraby.co.uk/content/projects/69/0
+- https://www.centrepompidou.fr/fr/programme/agenda/evenement/cTaraA
+- https://dunneandraby.co.uk/content/projects/403/
+- https://we-make-money-not-art.com/_your_works_exp/
+- https://mitpress.mit.edu/9780262541992/hertzian-tales/
+- https://mitpress.mit.edu/9780262019842/speculative-everything/
+- https://research.rca.ac.uk/en/publications/speculative-design-crafting-the-speculation/
+
+**Estado de Git:** solo documentos de la rama de trabajo actualizados; no se fusionó el PR.
