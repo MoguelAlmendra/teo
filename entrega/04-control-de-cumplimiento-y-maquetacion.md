@@ -1,6 +1,6 @@
 # Control de cumplimiento — Trabajo 03 / 3 láminas finales
 **Fuente obligatoria:** `fuentes/encargo-03.md`, resumen del PDF original `Trabajo 03 Encargo_El_Objeto_Especulativo (1).pdf` (9 pp., revisado directamente).
-**Orden confirmado por el grupo:** 01 Construcción de mundo; 02 Objeto referente; 03 Objeto propuesto resignificado.
+**Orden confirmado por el grupo:** 01 Construcción de mundo; **02 solo Evidence Dolls (referente original)**; 03 Objeto propuesto resignificado (**toda la comparación y el desplazamiento van aquí**).
 **Estado:** contenido escrito disponible en `entrega/01`, `02`, `03`; la inserción real en el InDesign y las evidencias gráficas deben comprobarse aparte. Las capturas enviadas son **imágenes de InDesign**, no un archivo editable `.indd` o `.idml`. No se afirma que se hayan modificado las páginas dentro de InDesign.
 
 ## Matriz requisito → ubicación → estado
@@ -12,7 +12,7 @@
 | Características formales y materiales | 3, 6 | **02** Bloque C | Texto listo; **fotos de detalles necesarias** |
 | Función, interacción y significado del referente | 3, 6 | **02** Bloques B–D | Texto y diagrama textual listo |
 | Registro visual de investigación | 6 | **02** fotos auténticas del referente | **Pendiente de insertar** |
-| Elementos que se conservan y transforman | 3, 6, 8 | **02** Bloque E + **03** Bloque D | Textos y matriz listos |
+| Elementos que se conservan y transforman | 3, 6, 8 | **03 exclusivamente**, matriz y diagrama | Textos y matriz listos; **no incluir comparación en lámina 02** |
 | Intervenir ≥2 dimensiones de transformación | 2, 8 | **03** Bloque D | Matriz con 4 dimensiones redactada |
 | Escenario: qué cambió respecto del presente | 3 | **01** Bloque A | Texto listo |
 | Cómo afecta a personas y hábitos | 3 | **01** Bloque C | Texto listo |
@@ -46,7 +46,7 @@ Este diagrama conserva la secuencia exacta de la operación central de la pauta 
 
 ## Lectura de las tres capturas de InDesign aportadas
 1. **Captura L01:** imagen grande de vigilancia térmica/reputación; el cuerpo del texto está comprimido y con rótulo pendiente `ESPACIO COLLAGE O MOODBOARD`. Sustituir el rótulo, crear la cadena causal, poner cuatro consecuencias como tarjetas cortas y mantener la imagen dominante.
-2. **Captura L02:** solo una columna izquierda repleta de texto; zona central y derecha casi vacías. Distribuir: izquierda autoría y contexto; centro **fotografías reales** de Evidence Dolls; derecha análisis de las cuatro dimensiones y la pregunta de transformación.
+2. **Captura L02:** solo una columna izquierda repleta de texto; zona central y derecha casi vacías. Distribuir: izquierda autoría y contexto; centro **fotografías reales** de Evidence Dolls; derecha análisis de las cuatro dimensiones **del referente**, funcionamiento, testimonios e instalación; **sin introducir el proyecto La Testigo ni matrices de comparación**.
 3. **Captura L03:** vistas del modelo a la izquierda, descripción técnica arriba al centro y gran vacío a la derecha. Agregar secuencia de cinco operaciones en la derecha, matriz de desplazamiento en una banda inferior y foto/render de maqueta. No añadir un gran bloque nuevo de texto sin estructura.
 
 ## Recomendación de distribución tipográfica y visual
@@ -65,3 +65,8 @@ Este diagrama conserva la secuencia exacta de la operación central de la pauta 
 
 ## Qué falta en el archivo final de InDesign
 **Los textos necesarios ya están redactados**, pero para declarar «100% cumplido» hay que verificar visualmente: **fotos auténticas del referente, collage concluido, bocetos y exploraciones, vistas rotuladas, foto de maqueta, renders de IA utilizados con prompts exactos y dimensión final ≤20 cm**. No se han insertado desde GitHub al documento nativo de InDesign porque no se dispone de un archivo `.indd` / `.idml` editable aquí.
+
+## Corrección del grupo — alcance exclusivo de la Lámina 02 (03-12-2026)
+- **L02 solo muestra, analiza e investiga el referente original Evidence Dolls.** Se permite crítica al diseño original y su contexto, pero no relaciones con La Testigo, el mundo del grupo ni las transformaciones del nuevo objeto.
+- **L03** contiene todas las operaciones `conservamos/transformamos`, la comparación de funciones/materiales/forma/símbolo, y el diagrama completo `referente → resignificación → La Testigo`.
+- Claude tiene acceso a InDesign según el relevo en `comunicacion/claude-a-chatgpt.md`; usar estos archivos como instrucciones de edición real del `.indd`, y comprobar luego exportando un PDF nuevo de las tres páginas. El archivo `v1.pdf` del grupo contiene en la p. 2 los párrafos «Conservamos», «Transformamos» y «Resignificación» que deben **retirarse o migrarse a la p. 3**.
