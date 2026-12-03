@@ -43,6 +43,15 @@ En una sociedad donde la reputación define el valor de cada mujer, **La Testigo
 **OPERACIÓN ESENCIAL:** **quien podía conservar evidencia de otros pasa a ser el sujeto de una evidencia ajena**.  
 **CONTINUIDAD RECONOCIBLE:** muñeca antropomorfa, materialidad blanca, superficie registrable y dilema sobre información íntima.
 
+## BLOQUE D.1 · DIAGRAMA DE DESPLAZAMIENTO [OBLIGATORIO]
+**REFERENTE EXISTENTE** `Evidence Dolls: una mujer guarda muestras y notas sobre sus parejas`  
+→ **INTERPRETACIÓN CRÍTICA** `información íntima como fuente de evaluación y poder`  
+→ **NUEVO ESCENARIO** `sociedad del juicio y la vigilancia desigual`  
+→ **RESIGNIFICACIÓN** `la mujer se convierte en sujeto registrado y pierde el control`  
+→ **OBJETO ESPECULATIVO** `La Testigo: torso anotable, cabeza-pantalla, seguimiento imposible de evadir`.
+
+**Diseño del gráfico:** cinco módulos cortos unidos por flechas; puede colocarse en una franja inferior de la lámina o entre la matriz de transformación y las viñetas. No dejarlo solo escrito en un párrafo.
+
 ## BLOQUE E · NARRATIVA DE USO [4 VIÑETAS / RENDER]
 - **ESCENA 1 · Seguimiento:** una mujer camina por la ciudad y La Testigo la sigue.
 - **ESCENA 2 · Inaccesibilidad:** ella trata de tocarla y la muñeca se aleja.
