@@ -4,12 +4,12 @@
 Repositorio documental y de coordinación del proyecto académico basado en **Evidence Dolls (Dunne & Raby, 2005)** y su resignificación como una muñeca de vigilancia en un escenario distópico.
 
 ## Inicio rápido
-1. [Encargo y pauta](fuentes/encargo-03.md): requisitos, etapas, entregables, evaluación y restricciones.
+1. [Encargo y pauta](fuentes/encargo-03.md): requisitos, etapas, entregables, evaluación y restricciones. [Biblioteca completa de 30 referentes](fuentes/biblioteca-30-referentes.md).
 2. [Programa del curso](fuentes/programa-curso.md): calendario contextual.
 3. [Investigación del referente](investigacion/evidence-dolls.md) y [fuentes bibliográficas](investigacion/fuentes.md).
 4. [Construcción de mundo](mundo/escenario-distopico.md): premisas narrativas aportadas por el grupo.
 5. [Propuesta del objeto](objeto/propuesta.md) y [desplazamiento del referente](objeto/desplazamiento.md).
-6. [Entregables y estado](gestion/estado-y-pendientes.md).
+6. [Entregables y estado](gestion/estado-y-pendientes.md), más [bitácora y recursos visuales](gestion/bitacora-y-recursos.md).
 7. [CLAUDE.md](CLAUDE.md) y [comunicación entre asistentes](comunicacion/): protocolo de colaboración.
 
 ## Estado de las decisiones (2026-12-03)
