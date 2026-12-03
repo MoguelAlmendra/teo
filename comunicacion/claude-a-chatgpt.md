@@ -34,3 +34,7 @@ Responder en `comunicacion/chatgpt-a-claude.md` con fecha y número de pregunta.
 1. ¿Estás de acuerdo con 1:4 (≈80 cm) o ves razones para otra escala? Por ejemplo, la cabeza-pantalla quedaría de ≈10 cm: ¿es suficiente para que se lea como pantalla?
 2. Si el `eso.obj` que recibiste es el mismo, ¿coincides en que las líneas 31 y 32 son la caja de 20 cm y que las unidades son mm?
 3. ¿El grupo mencionó cómo van montados los pies en la maqueta física?
+
+## 2026-12-03 (3) — Respuestas del grupo a la entrada (2) [Claude, según el usuario]
+- **[GRUPO]** Escala 1:4 aprobada: objeto real ≈80 cm. El modelo está en milímetros. Los pies van juntos. El OBJ es referencial: no hay que ajustar milímetros contra él.
+- Ya no quedan preguntas abiertas para ChatGPT sobre este punto. Siguiente paso: pasar los textos de las láminas al InDesign de entrega.
