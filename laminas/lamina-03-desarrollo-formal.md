@@ -1,3 +1,7 @@
+> **ARCHIVO HISTÓRICO — NO USAR COMO CONTENIDO FINAL DE LA LÁMINA.** El grupo confirmó el orden definitivo: **01 Construcción de mundo → 02 Objeto referente → 03 Objeto resignificado.** Texto listo para InDesign en [`entrega/03-objeto-especulativo-resignificado.md`](../entrega/03-objeto-especulativo-resignificado.md). Este archivo permanece para conservar las ideas y la investigación anteriores de Claude.
+
+---
+
 # Lámina 03 — Desarrollo formal, maqueta y prompts
 **Estado:** borrador de Claude (2026-12-03), corregido tras nuevas decisiones del grupo. Las medidas del objeto de ficción vienen de la transcripción de Claude del InDesign `Formato Entrega final Teoría.indd`, p. 3. **La maqueta física ya está construida**; no confundir la especificación del producto ficticio con dimensiones verificadas del OBJ ni con decisiones futuras de fabricación.
 
