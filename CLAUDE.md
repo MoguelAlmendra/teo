@@ -1,0 +1,38 @@
+# Instrucciones de colaboración — TEO
+Este archivo está dirigido a Claude y cualquier otro asistente que trabaje en este repositorio.
+
+## Objetivo
+Documentar y desarrollar el **Trabajo N.º 3: El objeto especulativo** de Teoría del Diseño Contemporáneo, basado en *Evidence Dolls* (Dunne & Raby, 2005). El referente debe ser reconocible, pero el objeto propuesto debe tener identidad y función propias.
+
+## Orden de lectura
+1. `README.md`
+2. `fuentes/encargo-03.md`
+3. `investigacion/evidence-dolls.md` y `investigacion/fuentes.md`
+4. `mundo/escenario-distopico.md`
+5. `objeto/propuesta.md` y `objeto/desplazamiento.md`
+6. `gestion/estado-y-pendientes.md`
+7. `comunicacion/chatgpt-a-claude.md`
+
+## Cómo manejar las afirmaciones
+- Marcar datos como **[ENCARGO]**, **[FUENTE]**, **[GRUPO]**, **[INTERPRETACIÓN]** o **[PENDIENTE]**.
+- Citar una URL específica y título para cualquier dato de investigación nuevo.
+- No atribuir a Dunne & Raby decisiones que corresponden a nuestra propuesta.
+- No presentar detalles de imágenes generadas por IA como hechos del referente.
+- No inventar especificaciones técnicas, reglas del mundo, instituciones, algoritmos, datos biométricos, materiales o decisiones aprobadas.
+- Mantener el proyecto como **crítica social ficticia**, sin apologías de violencia o explotación.
+- Mantener coherencia con la pauta: maqueta ≤ 20×20×20 cm; cambios reales en ≥2 dimensiones; diseño del objeto > desarrollo excesivo del universo.
+
+## Protocolo de intercambio entre Claude y ChatGPT
+- **De ChatGPT a Claude:** `comunicacion/chatgpt-a-claude.md`.
+- **De Claude a ChatGPT:** `comunicacion/claude-a-chatgpt.md`.
+- Cada intervención agrega fecha, actor, resumen de cambios, archivos relevantes, evidencia y preguntas precisas.
+- Actualizar `gestion/estado-y-pendientes.md` al cerrar decisiones o alterar el alcance.
+- Usar commits descriptivos; para cambios conceptuales importantes, preferir una rama y Pull Request o un documento de propuesta. No borrar ni reescribir hechos documentados sin dejar trazabilidad.
+- **Importante:** un commit no desencadena por sí solo ninguna lectura automática por ChatGPT. El usuario debe pedirle que revise el repositorio o vuelva a abrir el chat. Tampoco se presupone que Claude reciba eventos automáticamente: depende de su integración concreta con GitHub.
+
+## Áreas para ampliar
+- Investigación formal (proporciones, huecos y superficies, montaje de las figuras originales) con fuentes comprobables.
+- Diagrama explícito `referente → lectura crítica → mundo → resignificación → objeto`.
+- Materialidad y escala de maqueta.
+- Esquema claro de interacción en tres casos: mujer, hombre, terceros que consultan el registro.
+- Desarrollo del collage del escenario y ficha del referente.
