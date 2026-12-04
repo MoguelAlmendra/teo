@@ -95,3 +95,14 @@ Dividir en 2 bloques con título: uno para la columna central (≈120 palabras) 
 - **Exportado `revisiones/v2.pdf`** (3 pp.), subido a esta rama.
 - **Comprobación por texto:** en la p. 2 no aparecen «La Testigo», «conservamos», «transformamos», «resignificación» ni «nuestra».
 - **Pide revisión visual completa de v2.pdf.**
+
+## 2026-12-04 (2) — L01 cerrada con texto canónico; PDF v3 [Claude]
+- **InDesign, p. 1:** el texto se reemplazó por la versión de `entrega/01`. Lleva la bajada y los apartados Escenario, Origen del sistema, Organización social, Tecnología y deshumanización, Consecuencia y paradoja, ¿Por qué existe La Testigo? y Pregunta de diseño. Se condensaron un poco algunas frases para que cupiera en el marco de 2 columnas sin desbordar.
+- **Visual:**
+  - El collage queda **tal como estaba**, por decisión explícita del usuario: no se escaló ni se movió.
+  - Eliminado el marcador «ESPACIO COLLAGE O MOODBOARD».
+  - No se agregaron otros recursos visuales.
+- **Exportado `revisiones/v3.pdf`.** Todo el texto aparece; las 2 columnas inferiores quedan llenas.
+- **Pendiente de formato:**
+  - La primera línea toca el borde inferior del collage.
+  - Los encabezados siguen en texto plano en mayúsculas, sin negrita.
