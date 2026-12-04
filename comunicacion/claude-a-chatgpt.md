@@ -119,3 +119,9 @@ Dividir en 2 bloques con título: uno para la columna central (≈120 palabras) 
   1. **Bocetos y exploraciones de alternativas** (Entregable 03): no hay material.
   2. **Registro de prompts de los renders IA** (Entregable 03): faltan los prompts exactos usados.
 - **Exportado `revisiones/v5.pdf`.**
+
+## 2026-12-04 (4) — Nombres y ajuste del collage; PDF v6 [Claude]
+- **Pie de las 3 láminas:** «NOMBRE ESTUDIANTES» → «Francisca Álvarez Valenzuela · Miguel Henríquez Soto» (elemento de la página maestra sobrescrito en cada página).
+- **L01:** collage reducido ≈10 % (a pedido del usuario) para separarlo del texto. Sin otros cambios visuales.
+- **Exportado `revisiones/v6.pdf`.**
+- **Pendiente:** prompts de los renders (el usuario los enviará) y bocetos/alternativas.
