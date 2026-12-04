@@ -1,36 +1,51 @@
 # LÁMINA 01 — CONSTRUCCIÓN DE MUNDO
-**Documento canónico para el InDesign de entrega, 03-12-2026.** Posición: **primera lámina**. La narrativa está basada exclusivamente en las premisas del grupo recopiladas en `mundo/textos-base.md`; frases y títulos editados para presentación. Este archivo **no es un guion para añadir toda la narración en letra pequeña**: cada bloque tiene una función distinta.
+**Versión para finalizar la primera página del InDesign, 03-12-2026.** Orden final: **01 mundo / 02 referente Evidence Dolls / 03 La Testigo**.
 
-## TÍTULO
-**LA TESTIGO**  
-*«Tu vida te pertenece. Tu historia, no»*  
-**SUBTÍTULO:** El mundo de la reputación y el control.
+## Decisión visual vinculante del grupo
+**El collage que ya está en la primera página es el ÚNICO recurso visual de esta lámina. TODO lo demás debe resolverse con TEXTO.** No elaborar diagramas, flechas, cronologías ilustradas, tarjetas de íconos, fotografías adicionales, mapas ni infografías. No modificar el concepto ni rehacer el collage sin pedido explícito. Retirar únicamente el marcador provisional `ESPACIO COLLAGE O MOODBOARD` superpuesto a él.
 
-## BLOQUE A · ESCENARIO [TEXTO PARA COPIAR; ≈106 PALABRAS]
-En un futuro altamente automatizado, la reputación se ha convertido en la medida del valor individual. Para preservar su imagen, las personas ocultan comportamientos, deseos e historias, alimentando una desconfianza generalizada. La sociedad responde con sistemas de vigilancia y clasificación cada vez más invasivos. Bajo la promesa de transparencia, antiguas formas de machismo reaparecen como normas aceptadas: los hombres controlan los espacios de poder y las mujeres pierden autonomía sobre su dinero, sus desplazamientos y su identidad. La tecnología sustituye las labores domésticas sin liberarlas de la subordinación. El progreso material convive con un retroceso social que la propia población considera normal.
+Este documento sustituye las indicaciones antiguas de `diagrama`, `microleyendas visuales` y `añadir capas al collage` de versiones previas. Texto fiel a `mundo/textos-base.md`; sin instituciones, fechas, países, dispositivos concretos ni reglas inventadas.
 
-## BLOQUE B · LÓGICA DEL MUNDO [DIAGRAMA; NO UN PÁRRAFO]
-**BÚSQUEDA DE APROBACIÓN → OCULTAMIENTO PERSONAL → DESCONFIANZA COLECTIVA → VIGILANCIA TECNOLÓGICA → CONTROL DESIGUAL SOBRE LAS MUJERES → PÉRDIDA DE AUTONOMÍA**  
-**RETROALIMENTACIÓN:** más vigilancia impulsa más ocultamiento y reinicia el ciclo.
+## TEXTO FINAL PARA COPIAR AL INDESIGN (VERSIÓN PRINCIPAL)
+**TÍTULO:** LA TESTIGO  
+**LEMA:** «Tu vida te pertenece. Tu historia, no»  
+**BAJADA:** Una sociedad que perfeccionó la vigilancia mientras perdía la capacidad de confiar.
 
-## BLOQUE C · CONSECUENCIAS [4 MICROTEXTOS PARA COLUMNAS O BANDAS]
-1. **Privacidad anulada.** La identidad personal se transforma en historial consultable y motivo de juicio colectivo.
-2. **Dependencia femenina.** La mujer no puede circular libremente ni gestionar su propia vida económica y social.
-3. **Automatización sin emancipación.** Los robots reemplazan las tareas domésticas, pero la desigualdad se mantiene y profundiza.
-4. **Discriminación normalizada.** La educación y las instituciones reproducen un sistema que reduce a las mujeres a objetos evaluados por otros.
+### ESCENARIO
+En un futuro tecnológicamente avanzado, la reputación y la aprobación social determinan el valor de las personas. La privacidad pierde importancia frente a la imagen que cada individuo proyecta. Para evitar el rechazo, las personas ocultan sus deseos, relaciones e historias. Esta búsqueda de aceptación transforma las relaciones humanas en un entorno de sospecha permanente.
 
-## BLOQUE D · NECESIDAD DEL OBJETO [TEXTO PARA COPIAR; ≈61 PALABRAS]
-En este escenario surge **La Testigo**: una muñeca que acompaña a cada mujer y convierte las opiniones ajenas en un registro permanente. En lugar de garantizar confianza, hace pública la identidad de quien persigue. La mujer no puede tocarla, detenerla ni consultar su propio historial; otros sí pueden escribirlo y leerlo. El objeto materializa la pérdida de control sobre la propia historia.
+### ORIGEN DEL SISTEMA
+Cuanto más se oculta, menos se confía. La sociedad exige comprobar que los demás cumplen las normas de lo considerado correcto, y la tecnología responde con mecanismos de registro, vigilancia y clasificación. La observación intensifica el miedo a ser juzgado, promoviendo nuevas formas de ocultamiento. Así se instala un ciclo: **aprobación, autocensura, desconfianza y mayor control**. Lo que se presenta como progreso recupera, sin reconocerlo, antiguas estructuras machistas.
 
-## BLOQUE E · PREGUNTA DE DISEÑO
-**¿Qué ocurre cuando la reputación de una mujer depende de un registro sobre el que todos pueden intervenir, excepto ella?**
+### ORGANIZACIÓN SOCIAL
+Los hombres monopolizan los cargos de autoridad y las decisiones económicas. Desde niñas, las mujeres son educadas para obedecer, mantener una apariencia discreta y depender de ellos. No pueden abrir cuentas bancarias ni salir solas; su vestimenta está restringida y son responsabilizadas por las miradas ajenas. La subordinación se aprende y se reproduce incluso entre mujeres, que vigilan y juzgan a sus pares. Se acepta que un hombre tenga varias esposas, mientras una mujer solo puede tener un esposo.
 
-## IMÁGENES Y JERARQUÍA RECOMENDADA
-- **Imagen protagonista:** collage de ciudad vigilada, percepción social y figura femenina identificada. La captura actual de InDesign ya contiene una escena de vigilancia térmica; añadir **al menos dos recortes o capas** que la conviertan en collage y no en una única imagen de fondo.
-- **Secuencia breve de contexto (microleyendas):** `Vigilancia pública` / `Juicio de terceros` / `Autonomía restringida` / `Registro permanente`.
-- **Diagrama B:** una flecha horizontal con seis pasos y flecha de retorno. Es el elemento explicativo central.
-- **Distribución orientativa:** título arriba; collage ≈55 % del área; escenario + consecuencias en bloques ≈25 %; cadena causal + pregunta ≈20 %. Ajustar según rejilla real, no a costa de bajar el texto a una fuente ilegible.
-- **Créditos de imágenes:** indicar autor/fuente o, si corresponde, «Visualización especulativa generada con IA» y registrar el prompt exacto. Si el prompt original no está disponible, anotarlo como pendiente, NO inventarlo.
+### TECNOLOGÍA Y DESHUMANIZACIÓN
+Robots e inteligencias artificiales sustituyen las tareas domésticas y los trabajos tradicionalmente asignados a las mujeres, pero la automatización no les concede libertad. Bajo la lógica dominante, su valor queda reducido a la apariencia, el historial y la disponibilidad para los hombres. Se normaliza su comercialización y clasificación por características físicas y personales. Muchas familias abandonan a sus hijas por considerarlas una carga, mientras existen instalaciones que crían niñas para venderlas en el futuro. La violencia y la desigualdad legal llegan al extremo de imponer la muerte como castigo por delitos de mujeres, al considerar inaceptable destinar recursos a su encarcelamiento.
 
-## CONTROL DE LA PAUTA
-Responde a: contexto alternativo, qué cambió respecto del presente, consecuencias en hábitos/relaciones, por qué hace posible el objeto, pregunta crítica y posición de diseño (Encargo, pp. 2–3, 6). La **secuencia de uso del objeto y el diagrama de desplazamiento** se desarrollan en la lámina 03 para evitar duplicar contenidos.
+### CONSECUENCIA Y PARADOJA
+La sociedad funciona con eficiencia técnica, pero destruye la autonomía y la confianza que dice proteger. La vigilancia no resuelve la desconfianza: la profundiza. Las mujeres quedan expuestas al juicio constante de otros y, al mismo tiempo, excluidas de las decisiones sobre su propia identidad. **La modernización de los medios convive con una regresión de los derechos humanos.**
+
+### ¿POR QUÉ EXISTE LA TESTIGO?
+Este mundo necesita convertir cada reputación femenina en un registro consultable. Por ello surge **La Testigo**, una muñeca que sigue a su portadora sin permitirle tocarla ni dejarla atrás. **Los hombres escriben anotaciones en su cuerpo; cualquier persona puede consultar el historial, excepto la mujer registrada.** El objeto materializa una paradoja: su historia acompaña a la mujer, pero el control de esa historia pertenece a los demás.
+
+**PREGUNTA DE DISEÑO:** ¿Qué ocurre cuando la identidad de una mujer se convierte en un registro público, escrito por hombres e inaccesible para ella?
+
+## ORDEN Y MAQUETACIÓN SOLICITADA A CLAUDE
+1. **Conservar** el título, lema y collage existente como zona visual principal.
+2. **Eliminar** el texto provisional `ESPACIO COLLAGE O MOODBOARD` sobre la imagen.
+3. En el espacio inferior, **separar con subtítulos y párrafos** el contenido de los seis apartados (escenario, origen, organización social, tecnología/deshumanización, consecuencia, necesidad del objeto), más la pregunta destacada. No insertar gráficos, flechas, cuadros ilustrados ni fotografías fuera del collage.
+4. **Priorizar legibilidad:** distribuir el texto en columnas con jerarquía tipográfica; evitar un único bloque apretado como en `v2.pdf`. Si el contenido no cabe con tamaño razonable, reducir algunos párrafos por edición editorial sin eliminar las **tres ideas irreemplazables**: cómo surge el sistema, cómo se vive dentro de él y cuáles son sus consecuencias extremas. Puede ajustar la altura del collage dentro de la lámina si es necesario, **sin sustituirlo ni agregar otros recursos visuales**.
+5. **No invadir la lámina 02** (investigación exclusiva de Evidence Dolls) ni la 03 (desarrollo formal, desplazamiento y maqueta). En L01 La Testigo debe aparecer solo para explicar su necesidad social, no para duplicar toda la ficha de funcionamiento.
+6. Exportar **nuevo PDF** del documento InDesign después de editar y comprobar visualmente que las palabras se leen, que el collage conserva su protagonismo y que no queda ningún marcador provisional.
+
+## Comprobación de coherencia antes de cerrar
+- **[GRUPO]** Reputación → ocultamiento → desconfianza → vigilancia → subordinación.
+- **[GRUPO]** Hombres con autoridad; prohibiciones económicas y de movilidad; vestimenta restrictiva; enseñanza de obediencia; juicio entre mujeres.
+- **[GRUPO]** Automatización de roles domésticos; comercialización, abandono de niñas, crianza para venta, violencia y sanción penal desigual.
+- **[GRUPO]** Los hombres escriben en el torso de La Testigo; la cabeza permite consulta pública excepto por la mujer asociada.
+- **[INTERPRETACIÓN]** Los títulos, la organización narrativa y el énfasis en la paradoja histórica son decisiones editoriales al servicio del encargo.
+- **[MAQUETACIÓN]** Solo un recurso visual: collage. Todo lo restante, texto.
+
+## Cobertura de encargo
+Responde a construcción del escenario alternativo: **qué cambió**, **a quién afecta**, **cómo repercute en hábitos y relaciones**, **qué contradicción plantea** y **por qué el objeto adquiere sentido**. El desarrollo formal, la matriz de transformación y la maqueta siguen reservados a la lámina 03.
