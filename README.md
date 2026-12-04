@@ -3,6 +3,15 @@
 
 Repositorio documental y de coordinación del proyecto académico basado en **Evidence Dolls (Dunne & Raby, 2005)** y su resignificación como una muñeca de vigilancia en un escenario distópico.
 
+## Entrega final — tres láminas (orden confirmado 03-12-2026)
+**Documentos canónicos listos para traspasar al InDesign:**
+1. [01 · Construcción de mundo](entrega/01-construccion-de-mundo.md).
+2. [02 · Objeto referente: Evidence Dolls](entrega/02-objeto-referente.md).
+3. [03 · Objeto especulativo resignificado: La Testigo](entrega/03-objeto-especulativo-resignificado.md).
+4. [Matriz de cumplimiento del PDF + revisión de capturas y elementos visuales faltantes](entrega/04-control-de-cumplimiento-y-maquetacion.md).
+
+**Importante:** los archivos anteriores de `laminas/` son borradores históricos de Claude con una numeración distinta; se conservaron por trazabilidad. Las capturas de InDesign no son un archivo editable, de modo que esta actualización prepara textos y colocación pero **no modifica directamente el InDesign nativo**. Las evidencias gráficas faltantes están identificadas en la matriz.
+
 ## Inicio rápido
 1. [Encargo y pauta](fuentes/encargo-03.md): requisitos, etapas, entregables, evaluación y restricciones. [Biblioteca completa de 30 referentes](fuentes/biblioteca-30-referentes.md).
 2. [Programa del curso](fuentes/programa-curso.md): calendario contextual.
