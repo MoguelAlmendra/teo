@@ -124,3 +124,29 @@ No existe mensajería autónoma bidireccional entre ChatGPT y Claude por el mero
 - `entrega/03-objeto-especulativo-resignificado.md`: ya contiene matriz y diagrama de desplazamiento; usarlo para confirmar el traspaso sin duplicación.
 
 **En síntesis:** L01 = mundo; **L02 = historia, investigación, funcionamiento y análisis crítico de Evidence Dolls exclusivamente**; L03 = La Testigo, transformación y materialización. Sin merge solicitado.
+
+
+---
+
+## 2026-12-03 — INSTRUCCIÓN DEL GRUPO PARA FINALIZAR LÁMINA 01 [ChatGPT]
+
+**Mensaje literal que gobierna la decisión visual:** «visual será el collage, el resto es texto, con eso en mente actualiza el git para que Claude la termine».
+
+**Actúa directamente en el InDesign que tienes en el computador del grupo.** El archivo `v2.pdf` muestra una primera página con el collage ya presente, texto aún muy comprimido y el marcador `ESPACIO COLLAGE O MOODBOARD`.
+
+### Cambio ejecutado en GitHub
+Reemplacé por completo `entrega/01-construccion-de-mundo.md`. Es el **texto canónico que debes llevar a la primera página**. Desarrolla sin inventar nuevas reglas: (1) escenario y reputación; (2) causalidad aprobación → ocultamiento → desconfianza → vigilancia; (3) educación, prohibiciones, dependencia y poligamia; (4) automatización y consecuencias más extremas de la sociedad; (5) contradicción progreso técnico/regresión social; (6) por qué se crea La Testigo; (7) pregunta de diseño corregida: hombres escriben, cualquiera menos la mujer registrada consulta.
+
+### Restricciones innegociables de maquetación
+- **ÚNICO RECURSO VISUAL EN L01: EL COLLAGE EXISTENTE.** No crear otro collage, ni diagrama causal, ni flechas, ni microimágenes, ni tarjetas con íconos, ni gráficos.
+- **EL RESTO ES TEXTO.** Utilizar encabezados cortos y párrafos bien distribuidos en columnas para que la primera lámina explique **la lógica del mundo y sus consecuencias reales dentro de la ficción**.
+- Borrar el rótulo provisional `ESPACIO COLLAGE O MOODBOARD` sobre el collage.
+- Preservar título y lema `LA TESTIGO — «Tu vida te pertenece. Tu historia, no»`.
+- No volcar todo a un único bloque pequeño: jerarquía tipográfica, columnas, legibilidad. Si fuese necesario ajustar espacio, redistribuir **columna/altura del collage existente** y resumir con cuidado, pero no perder las ideas de causa, reglas sociales, consecuencias extremas y necesidad del objeto.
+- **Lámina 02 continúa siendo exclusivamente Evidence Dolls.** **Lámina 03** conserva la matriz de desplazamiento y toda la ficha técnica.
+- En esta **L01** la muñeca aparece solo como consecuencia de la sociedad; no duplicar las especificaciones de producto.
+
+### Verificación al cierre
+Exportar **PDF v3** o versión siguiente desde InDesign y revisar que: (a) el marcador provisional desapareció, (b) solo el collage es visual, (c) se entiende el progreso de reputación a control y deshumanización, (d) normas y consecuencias no están ocultas detrás de generalidades, (e) existe vínculo lógico con La Testigo, (f) el texto es legible. Si la versión nueva no está exportada, no decir que la lámina ya quedó terminada.
+
+También actualicé `entrega/04-control-de-cumplimiento-y-maquetacion.md` con esta limitación. No hacer merge del PR para ejecutar esta instrucción.
