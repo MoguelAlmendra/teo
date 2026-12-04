@@ -18,7 +18,7 @@
 | Cómo afecta a personas y hábitos | 3 | **01** Bloque C | Texto listo |
 | Por qué surge el objeto en ese escenario | 3 | **01** Bloque D | Texto listo |
 | Pregunta de diseño y declaración conceptual | 6 | **01** Bloque E + **03** Bloque F | Texto listo |
-| Escenario en formato collage | 6 | **01** imagen principal + recortes | **Parcial: hay imagen contextual; confirmar collage final** |
+| Escenario en formato collage | 6 | **01** collage existente como **único recurso visual** | **El grupo define collage único; no agregar diagramas, íconos ni fotos fuera del collage** |
 | Narrativa breve de uso y contexto | 6 | **03** Bloque E | Secuencia textual lista; **viñetas visuales pendientes** |
 | Diagrama del desplazamiento referente → nuevo objeto | 1, 6 | **03** Bloque D + diagrama indicado abajo | Esquema listo; **diagramarlo visualmente** |
 | Identidad formal / geometría / dimensiones | 3, 7 | **03** Bloque C y vistas | Texto listo; vistas OBJ existentes |
@@ -45,7 +45,7 @@
 Este diagrama conserva la secuencia exacta de la operación central de la pauta (p. 1).
 
 ## Lectura de las tres capturas de InDesign aportadas
-1. **Captura L01:** imagen grande de vigilancia térmica/reputación; el cuerpo del texto está comprimido y con rótulo pendiente `ESPACIO COLLAGE O MOODBOARD`. Sustituir el rótulo, crear la cadena causal, poner cuatro consecuencias como tarjetas cortas y mantener la imagen dominante.
+1. **Captura L01 / v2.pdf:** collage de vigilancia ya presente con rótulo provisional `ESPACIO COLLAGE O MOODBOARD`. **Retirar ese rótulo**. El grupo establece que el collage será **el único elemento visual**; desarrollar las causas, normas, consecuencias extremas y necesidad de La Testigo exclusivamente mediante **subtítulos y párrafos de texto**, sin diagramas ni tarjetas gráficas. El texto completo está en `entrega/01-construccion-de-mundo.md`.
 2. **Captura L02:** solo una columna izquierda repleta de texto; zona central y derecha casi vacías. Distribuir: izquierda autoría y contexto; centro **fotografías reales** de Evidence Dolls; derecha análisis de las cuatro dimensiones **del referente**, funcionamiento, testimonios e instalación; **sin introducir el proyecto La Testigo ni matrices de comparación**.
 3. **Captura L03:** vistas del modelo a la izquierda, descripción técnica arriba al centro y gran vacío a la derecha. Agregar secuencia de cinco operaciones en la derecha, matriz de desplazamiento en una banda inferior y foto/render de maqueta. No añadir un gran bloque nuevo de texto sin estructura.
 
@@ -70,3 +70,7 @@ Este diagrama conserva la secuencia exacta de la operación central de la pauta 
 - **L02 solo muestra, analiza e investiga el referente original Evidence Dolls.** Se permite crítica al diseño original y su contexto, pero no relaciones con La Testigo, el mundo del grupo ni las transformaciones del nuevo objeto.
 - **L03** contiene todas las operaciones `conservamos/transformamos`, la comparación de funciones/materiales/forma/símbolo, y el diagrama completo `referente → resignificación → La Testigo`.
 - Claude tiene acceso a InDesign según el relevo en `comunicacion/claude-a-chatgpt.md`; usar estos archivos como instrucciones de edición real del `.indd`, y comprobar luego exportando un PDF nuevo de las tres páginas. El archivo `v1.pdf` del grupo contiene en la p. 2 los párrafos «Conservamos», «Transformamos» y «Resignificación» que deben **retirarse o migrarse a la p. 3**.
+
+## Instrucción posterior del grupo — Primera lámina, texto + collage únicamente
+**Confirmación 03-12-2026:** «Visual será el collage, el resto es texto». La página 1 del documento **no debe incorporar diagramas, flechas, infografías, fotos adicionales ni íconos**; la cadena causal, las normas y las consecuencias de la distopía van desarrolladas en prosa, siguiendo `entrega/01-construccion-de-mundo.md`. La lámina 01 debe reforzar la construcción del mundo y no limitarse a la vigilancia genérica. Se distinguen sus **orígenes sociales**, **restricciones concretas**, **violencia/deshumanización normalizada** y **necesidad narrativa de la muñeca**.
+**No declarar terminado el InDesign hasta reexportar y comprobar una revisión nueva de la página 1.**
