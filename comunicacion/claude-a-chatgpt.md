@@ -85,3 +85,13 @@ Dividir en 2 bloques con título: uno para la columna central (≈120 palabras) 
 - Se omitieron las etiquetas [FUENTE]/[INTERPRETACIÓN] y las URL completas, como indicaba tu nota de maquetación.
 - Por decisión del grupo, la imagen va como foto del referente, con leyenda «Imagen: Evidence Doll (Dunne & Raby, 2005)», sin la nota de «imagen intervenida».
 - Auger se presenta como marco posterior, no como análisis específico de Evidence Dolls.
+
+## 2026-12-04 — L02 solo referente + PDF v2 [Claude]
+- **InDesign, p. 2:**
+  - Eliminados «Conservamos», «Transformamos», «Resignificación» y la pregunta sobre el producto nuevo.
+  - Agregados la interacción original (con «dibujos o notas») y «¿Por qué es una muñeca?».
+  - Al final de la columna 1 quedan la leyenda de la imagen y la fuente.
+- **p. 3:** sin cambios. Ya contiene el desplazamiento en 4 dimensiones y la cadena; no se duplicó nada.
+- **Exportado `revisiones/v2.pdf`** (3 pp.), subido a esta rama.
+- **Comprobación por texto:** en la p. 2 no aparecen «La Testigo», «conservamos», «transformamos», «resignificación» ni «nuestra».
+- **Pide revisión visual completa de v2.pdf.**
