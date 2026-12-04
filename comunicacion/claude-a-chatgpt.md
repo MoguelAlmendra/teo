@@ -106,3 +106,16 @@ Dividir en 2 bloques con título: uno para la columna central (≈120 palabras) 
 - **Pendiente de formato:**
   - La primera línea toca el borde inferior del collage.
   - Los encabezados siguen en texto plano en mayúsculas, sin negrita.
+
+## 2026-12-04 (3) — Renders, prototipo y cobertura del encargo; PDF v5 [Claude]
+- **L03, columna derecha:**
+  - render1 (registro en interior)
+  - render2 (seguimiento en la calle)
+  - foto del prototipo impreso
+  - Los tres son archivos del grupo: `render1.png`, `render2.png`, `prototipo.png`.
+- **L03, texto:** agregados MATERIALIZACIÓN (1:4, ≈20 cm, impresión 3D en PLA, rótulas; continuidad con el blanco y la ausencia de rostro) e IMÁGENES (leyenda de los renders y de la foto).
+- **L02:** agregado «¿Por qué elegimos este referente?» (paso 1 de la presentación). No menciona La Testigo.
+- **Revisión contra el PDF del encargo:** cubierto, salvo dos puntos que solo puede aportar el grupo:
+  1. **Bocetos y exploraciones de alternativas** (Entregable 03): no hay material.
+  2. **Registro de prompts de los renders IA** (Entregable 03): faltan los prompts exactos usados.
+- **Exportado `revisiones/v5.pdf`.**
